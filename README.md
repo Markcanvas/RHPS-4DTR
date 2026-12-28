@@ -1,6 +1,6 @@
 # RHPS-4DTR
 
-MATLAB inference code for infrared small target detection using replica hypergraph correction (RH) and pairwise support (PS) after four-dimensional tensor ring background estimation. This release uses the fixed P06 configuration reported in Table 3.
+MATLAB inference code for infrared small target detection using replica hypergraph correction (RH) and pairwise support (PS) after four-dimensional tensor ring background estimation. This release uses the fixed parameter configuration reported in Table 3.
 
 ## Quick start
 
