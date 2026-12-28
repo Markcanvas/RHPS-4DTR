@@ -1,5 +1,5 @@
 function p = rhps_parameters()
-%RHPS_PARAMETERS Fixed inference configuration (P06, Table 3).
+%RHPS_PARAMETERS Fixed inference parameters reported in Table 3.
 p.Nw = 35; p.stride = 17; p.Nt = 15;
 p.H = 3.2; p.lambda2 = 250; p.Q = 33;
 p.rho0 = 0.01; p.growth = 1.2;
