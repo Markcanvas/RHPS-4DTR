@@ -48,7 +48,7 @@ Files must be consecutive, beginning at 0001. The reader follows the paper imple
 | File | Role |
 | --- | --- |
 | `RHPS_4DTR.m` | Algorithm 1, one fixed-parameter forward pass |
-| `rhps_parameters.m` | Frozen parameters shared by the three stages |
+| `rhps_parameters.m` | Fixed parameters shared by the three stages |
 | `private/replica_grid.m`, `private/replicas.m` | Boundary-aligned overlapping blocks, extraction and coverage-normalized averaging |
 | `private/tr_background.m` | Stage I, two cyclic unfoldings and 33 updates (Eqs. 44–53) |
 | `private/rh_correction.m` | Stage II, directional reference and closed-form mean/deviation correction (Eq. 56) |
