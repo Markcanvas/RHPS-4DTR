@@ -1,0 +1,58 @@
+RHPS-4DTR Academic Research License, Version 1.0
+Copyright (c) 2026 Haoliang Han
+
+1. Scope
+
+This license covers the original RHPS-4DTR code and documentation that
+Haoliang Han has authority to license (the "Software"). It does not change
+any rights in third-party materials, even when included in the same file.
+
+The upstream 4D_ISTD material remains subject to its MIT license in
+LICENSE-4D_ISTD.txt. The example images remain under CC BY 4.0 as described
+in example/sequence1/ATTRIBUTION.md. The restrictions below do not apply
+to those materials. This license does not restrict rights available
+independently under applicable law.
+
+2. Academic use
+
+Subject to these terms, the copyright holder grants you a worldwide,
+non-exclusive, royalty-free license to use, copy, run, study, modify,
+improve and redistribute the Software, including modified versions, for
+noncommercial academic research and teaching. These activities include
+reproducing results, benchmarking methods, conducting peer review and
+developing new research methods.
+
+You may publish and present your research findings, including in theses,
+journals and conference proceedings. Publication through a commercial
+academic publisher does not by itself make your research commercial use.
+
+3. Sharing copies
+
+When sharing the Software or a modified version, retain the copyright
+notice, this license and applicable third-party notices. Identify material
+changes and their authors. Recipients receive the covered portions under
+this license. Do not purport to grant commercial rights in those portions.
+You may share code for replication in public research repositories under
+these conditions. No endorsement by the authors is implied.
+
+4. Commercial use
+
+Commercial use of the Software, including as part of a modified version,
+requires prior written permission from Haoliang Han. Commercial use means
+use primarily intended for commercial advantage or financial compensation.
+Examples include selling or licensing the Software for a fee, incorporating
+it into a commercial product or paid service, and using it for commercial
+product development or paid consulting. All rights not granted are reserved.
+
+5. Disclaimer of warranty and limitation of liability
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTIES OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, NON-INFRINGEMENT, ACCURACY OR RELIABILITY. USERS ARE
+RESPONSIBLE FOR VALIDATING RESULTS AND ASSESSING SUITABILITY FOR THEIR USE.
+
+TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER AND
+CONTRIBUTORS SHALL NOT BE LIABLE FOR CLAIMS, DAMAGES OR OTHER LIABILITY
+ARISING FROM THE SOFTWARE OR ITS USE OR INABILITY TO BE USED, WHETHER IN
+CONTRACT, TORT OR OTHERWISE. NOTHING IN THIS LICENSE EXCLUDES OR LIMITS
+LIABILITY THAT CANNOT LAWFULLY BE EXCLUDED OR LIMITED.
