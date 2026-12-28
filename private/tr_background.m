@@ -24,7 +24,7 @@ for q = 1:p.Q
         X = left(:,keep)*diag(s(keep)-0.5/rho)*right(:,keep)';
         U{k} = ipermute(reshape(X,dims),order); %#ok<AGROW>
     end
-    % Preserve the arithmetic order of the frozen implementation.
+    % Preserve the arithmetic order of the original TR solver.
     center = U{1}+U{2}+(C{1}+C{2})/rho+(D-T-N-E/rho);
     B = (center/3)*3/3;
     v = D-B-N-E/rho;
